@@ -1,0 +1,135 @@
+@import url("https://fonts.cdnfonts.com/css/recolors-personal-use");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --color-bg: #000;
+  --color-text: #fff;
+  --color-accent: #898585;
+  --font-base: "Arial Narrow Bold", Impact, Haettenschweiler, sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  font-family: var(--font-base);
+}
+
+.main {
+  padding: 1rem 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  z-index: 10;
+}
+
+.navbar__links {
+  display: flex;
+  gap: 3rem;
+  list-style: none;
+}
+
+.navbar__links a {
+  color: black;
+  text-decoration: none;
+  font-size: 1.25rem;
+  transition: color 0.3s ease;
+}
+
+.navbar__links a:hover {
+  color: var(--color-accent);
+}
+
+.navbar__brand {
+  font-size: clamp(2rem, 5vw, 4rem);
+  font-weight: 900;
+}
+
+.hero {
+  text-align: center;
+  margin: 2rem 0;
+  z-index: 1;
+  position: relative;
+}
+
+.hero__title {
+  font-size: 20vw;
+  text-transform: uppercase;
+  line-height: 1;
+  font-family: "Recolors Personal Use", sans-serif;
+}
+
+.product-info {
+  max-width: 25ch;
+  margin-bottom: 3rem;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.product-info__block {
+  margin-bottom: 2rem;
+}
+
+.product-info__heading {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.product-info__text {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.footer-bar {
+  display: flex;
+  position: absolute;
+  justify-content: space-between;
+  font-size: 1.1rem;
+  position: relative;
+}
+
+.footer-bar__item {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.footer-bar__item:hover {
+  color: var(--color-accent);
+}
+
+#hero-images__item--front {
+  position: absolute;
+  top: 30%;
+  right: 25%;
+  z-index: 4;
+  scale: 0.6;
+}
+
+#hero-images__item--middle {
+  position: absolute;
+  top: 55%;
+  right: 18%;
+  z-index: 3;
+  scale: 0.5;
+}
+
+#hero-images__item--back {
+  position: absolute;
+  top: 40%;
+  right: 10%;
+  z-index: 2;
+  scale: 0.7;
+}
